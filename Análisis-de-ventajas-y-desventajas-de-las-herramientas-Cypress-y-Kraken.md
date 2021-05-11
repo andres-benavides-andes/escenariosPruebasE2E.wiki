@@ -9,6 +9,7 @@
 |-|
 |Curva de aprendizaje alta.|
 |Consumo de recursos de la máquina.|
+|Tiene problemas cuando se cambia la url y no se refresca la pagina|
 
 # Kraken
 
